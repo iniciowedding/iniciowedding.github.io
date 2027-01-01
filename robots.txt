@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iniciowedding.github.io/wedding-sian/kimono-korea/sitemap.xml
